@@ -1,7 +1,7 @@
 {
  "reportTime": "UNAVAILABLE",
  "confidence": "UNAVAILABLE",
- "liveSnapshot": "5 Dec 2026 · 2:22 PM PHT",
+ "liveSnapshot": "6 Dec 2026 · 6:14 AM PHT",
  "overall": "UNAVAILABLE",
  "limiter": "UNAVAILABLE",
  "limiterDetail": "UNAVAILABLE",
@@ -20,27 +20,27 @@
   "details": []
  },
  "turningPoint": {
-  "date": "2026-12-08",
-  "day": "Tue",
+  "date": "2026-12-07",
+  "day": "Mon",
   "from": "POOR",
   "to": "MARGINAL"
  },
  "worstDay": {
-  "date": "2026-12-05",
-  "day": "Sat",
-  "windKt": "16",
-  "gustKt": "25",
+  "date": "2026-12-06",
+  "day": "Sun",
+  "windKt": "17",
+  "gustKt": "24",
   "rain": "Mostly dry"
  },
  "sevenDay": [
   {
-   "date": "2026-12-05",
-   "day": "Sat",
+   "date": "2026-12-06",
+   "day": "Sun",
    "fishing": "POOR",
    "activity": "LOW",
    "supply": "BELOW NORMAL",
-   "windKt": "16",
-   "gustKt": "25",
+   "windKt": "17",
+   "gustKt": "24",
    "rain": "Mostly dry",
    "flags": [
     "WORST",
@@ -48,26 +48,13 @@
    ]
   },
   {
-   "date": "2026-12-06",
-   "day": "Sun",
-   "fishing": "POOR",
-   "activity": "LOW",
-   "supply": "BELOW NORMAL",
-   "windKt": "16",
-   "gustKt": "23",
-   "rain": "Mostly dry",
-   "flags": [
-    "SHORTAGE"
-   ]
-  },
-  {
    "date": "2026-12-07",
    "day": "Mon",
-   "fishing": "POOR",
-   "activity": "LOW",
-   "supply": "BELOW NORMAL",
+   "fishing": "MARGINAL",
+   "activity": "REDUCED",
+   "supply": "NORMAL → softening",
    "windKt": "15",
-   "gustKt": "22",
+   "gustKt": "21",
    "rain": "Mostly dry",
    "flags": [
     "SHORTAGE"
@@ -79,8 +66,8 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "9.0",
-   "gustKt": "17",
+   "windKt": "12",
+   "gustKt": "18",
    "rain": "Mostly dry",
    "flags": [
     "BEST",
@@ -107,7 +94,7 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "11",
+   "windKt": "13",
    "gustKt": "18",
    "rain": "Mostly dry",
    "flags": [
@@ -126,6 +113,19 @@
    "flags": [
     "SHORTAGE"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "fishing": "MARGINAL",
+   "activity": "REDUCED",
+   "supply": "NORMAL → softening",
+   "windKt": "14",
+   "gustKt": "22",
+   "rain": "Mostly dry",
+   "flags": [
+    "SHORTAGE"
+   ]
   }
  ],
  "currentsSourceLine": "UNAVAILABLE",
@@ -138,16 +138,16 @@
    "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.2,
-    "dir": "WNW",
-    "range24h": "0.0–0.5",
+    "kt": 0.0,
+    "dir": "E",
+    "range24h": "0.0–0.4",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
     "kt": 15.0,
     "dir": "E",
-    "gustKt": 24.3,
+    "gustKt": 21.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -156,7 +156,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 23"
+    "modelBestHour": "Sun 23"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -165,19 +165,19 @@
    "name": "Culion",
    "lat": 11.8905,
    "lng": 120.022,
-   "rating": "POOR",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.4–1.1",
-    "status": "Strong",
+    "kt": 0.5,
+    "dir": "W",
+    "range24h": "0.2–0.5",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
     "kt": 15.0,
     "dir": "E",
-    "gustKt": 24.3,
+    "gustKt": 21.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -186,7 +186,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 23"
+    "modelBestHour": "Sun 23"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -198,25 +198,25 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.6,
+    "kt": 0.2,
     "dir": "WNW",
-    "range24h": "0.2–0.8",
-    "status": "Moderate",
+    "range24h": "0.2–0.9",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 15.8,
+    "kt": 15.4,
     "dir": "E",
-    "gustKt": 20.6,
+    "gustKt": 20.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Sun 20"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -228,16 +228,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.1,
-    "dir": "N",
+    "kt": 0.2,
+    "dir": "NW",
     "range24h": "0.1–0.5",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 17.5,
-    "dir": "ESE",
-    "gustKt": 24.3,
+    "kt": 18.0,
+    "dir": "E",
+    "gustKt": 25.1,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -246,7 +246,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Mon 05"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -258,16 +258,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.3,
-    "dir": "W",
-    "range24h": "0.3–0.6",
+    "kt": 0.4,
+    "dir": "WSW",
+    "range24h": "0.4–0.7",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.9,
-    "dir": "ENE",
-    "gustKt": 25.5,
+    "kt": 19.3,
+    "dir": "E",
+    "gustKt": 25.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -276,7 +276,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sun 13"
+    "modelBestHour": "Sun 20"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -285,19 +285,19 @@
    "name": "Cabunlawan",
    "lat": 11.3839,
    "lng": 120.0969,
-   "rating": "POOR",
+   "rating": "UNAVAILABLE",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.5,
-    "dir": "W",
+    "kt": 0.2,
+    "dir": "WSW",
     "range24h": "0.2–0.5",
-    "status": "Moderate",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.3,
+    "kt": 20.1,
     "dir": "E",
-    "gustKt": 24.5,
+    "gustKt": 25.9,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -306,7 +306,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Sun 22"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -315,19 +315,19 @@
    "name": "Decabaitot",
    "lat": 11.6483,
    "lng": 119.9629,
-   "rating": "POOR",
+   "rating": "UNAVAILABLE",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.4–1.5",
-    "status": "Strong",
+    "kt": 0.4,
+    "dir": "W",
+    "range24h": "0.2–1.1",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.3,
+    "kt": 20.1,
     "dir": "E",
-    "gustKt": 24.5,
+    "gustKt": 25.9,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -336,7 +336,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Sun 15"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -348,16 +348,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.4–1.3",
-    "status": "Strong",
+    "kt": 0.4,
+    "dir": "W",
+    "range24h": "0.2–0.8",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.0,
+    "kt": 17.7,
     "dir": "E",
-    "gustKt": 22.9,
+    "gustKt": 23.5,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -366,7 +366,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sun 13"
+    "modelBestHour": "Sun 21"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -378,16 +378,16 @@
    "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.5,
+    "kt": 0.3,
     "dir": "W",
-    "range24h": "0.3–0.6",
-    "status": "Moderate",
+    "range24h": "0.3–0.4",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
     "kt": 15.0,
     "dir": "E",
-    "gustKt": 24.3,
+    "gustKt": 21.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -396,7 +396,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 23"
+    "modelBestHour": "Sun 23"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -408,16 +408,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.5,
+    "kt": 0.3,
     "dir": "W",
-    "range24h": "0.3–0.6",
-    "status": "Moderate",
+    "range24h": "0.3–0.4",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.4,
-    "dir": "ESE",
-    "gustKt": 25.3,
+    "kt": 18.2,
+    "dir": "E",
+    "gustKt": 24.3,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -426,7 +426,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 22"
+    "modelBestHour": "Sun 23"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -435,19 +435,19 @@
    "name": "Ciron",
    "lat": 11.7804,
    "lng": 120.0837,
-   "rating": "POOR",
+   "rating": "UNAVAILABLE",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.6,
+    "kt": 0.2,
     "dir": "WNW",
-    "range24h": "0.2–0.6",
-    "status": "Moderate",
+    "range24h": "0.0–0.3",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 19.5,
+    "kt": 20.5,
     "dir": "E",
-    "gustKt": 26.6,
+    "gustKt": 26.8,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -456,7 +456,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sun 13"
+    "modelBestHour": "Sun 20"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -468,16 +468,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.3,
-    "dir": "NW",
-    "range24h": "0.1–0.5",
+    "kt": 0.2,
+    "dir": "NNW",
+    "range24h": "0.0–0.4",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 17.5,
-    "dir": "ESE",
-    "gustKt": 24.3,
+    "kt": 18.0,
+    "dir": "E",
+    "gustKt": 25.1,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -486,7 +486,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Mon 05"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -500,14 +500,14 @@
    "current": {
     "kt": 0.2,
     "dir": "NNW",
-    "range24h": "0.1–0.7",
+    "range24h": "0.1–0.4",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 17.5,
-    "dir": "ESE",
-    "gustKt": 24.3,
+    "kt": 18.0,
+    "dir": "E",
+    "gustKt": 25.1,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -516,7 +516,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Mon 05"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -528,16 +528,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.5–1.1",
-    "status": "Strong",
+    "kt": 0.6,
+    "dir": "W",
+    "range24h": "0.3–0.6",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.0,
+    "kt": 17.7,
     "dir": "E",
-    "gustKt": 22.9,
+    "gustKt": 23.5,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -546,7 +546,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sun 13"
+    "modelBestHour": "Sun 22"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -558,16 +558,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.3,
-    "dir": "W",
-    "range24h": "0.2–0.4",
+    "kt": 0.2,
+    "dir": "WNW",
+    "range24h": "0.1–0.3",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.4,
-    "dir": "ESE",
-    "gustKt": 25.3,
+    "kt": 18.2,
+    "dir": "E",
+    "gustKt": 24.3,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -576,7 +576,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 22"
+    "modelBestHour": "Sun 23"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -588,25 +588,25 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.6,
-    "dir": "NW",
-    "range24h": "0.1–1.2",
-    "status": "Moderate",
+    "kt": 0.2,
+    "dir": "SE",
+    "range24h": "0.0–0.8",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 17.6,
+    "kt": 19.0,
     "dir": "E",
-    "gustKt": 22.7,
+    "gustKt": 25.1,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Sat 17"
+    "modelBestHour": "Sun 22"
    },
    "note": "Not listed in this report; rating from live model rules"
   }
