@@ -435,7 +435,7 @@
    "name": "Ciron",
    "lat": 11.7804,
    "lng": 120.0837,
-   "rating": "UNAVAILABLE",
+   "rating": "VERY POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
     "kt": 0.4,
