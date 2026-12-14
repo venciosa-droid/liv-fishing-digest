@@ -1,23 +1,67 @@
 {
- "reportTime": "UNAVAILABLE",
- "confidence": "UNAVAILABLE",
+ "reportTime": "15 Dec 2026 · 6:17 AM PHT",
+ "confidence": "HIGH",
  "liveSnapshot": "15 Dec 2026 · 6:17 AM PHT",
- "overall": "UNAVAILABLE",
- "limiter": "UNAVAILABLE",
- "limiterDetail": "UNAVAILABLE",
+ "overall": "MARGINAL",
+ "limiter": "WIND + CURRENT combination",
+ "limiterDetail": "WIND + CURRENT combination (ECMWF 8–37 kph, gusts to 50; windiest: Nangalao, Cabunlawan, Decabaitot, Barangonan); currents 0.0–1.5 kt (Marine); rain light/dry",
  "pagasa": {
   "status": "UNAVAILABLE",
-  "detail": "UNAVAILABLE"
+  "detail": "PAGASA feed could not be reached this run — check https://www.pagasa.dost.gov.ph/ manually."
  },
  "changed": {
-  "title": "UNAVAILABLE",
-  "items": []
+  "title": "Change vs last digest (14 Dec PM)",
+  "items": [
+   "GOOD grounds 2 → 7 of 16. Ground moves: Culion MARGINAL→POOR; Tara POOR→GOOD; Nangalao MARGINAL→VERY POOR; Cabunlawan MARGINAL→POOR; Decabaitot POOR→VERY POOR; Maglalambay MARGINAL→GOOD; Ciron MARGINAL→POOR; Decabobo MARGINAL→GOOD; Turda MARGINAL→GOOD; Binudac MARGINAL→POOR; Panlaitan MARGINAL→GOOD. Supply: 5D BELOW NORMAL→NORMAL → softening; 7D NORMAL → softening→ABOVE NORMAL. Check supply lines below.",
+   "Grounds: 7 GOOD / 1 MARGINAL / 6 POOR / 2 VERY POOR of 16. Above 18 kph is bad.",
+   "Fishermen activity: REDUCED today. Best window: Best hour ~ Tue 10 (next 24h) at Panlaitan. Calmest regional wind Tue 10 (~18 kph avg); windiest Wed 05 (~28 kph)."
+  ]
  },
- "supply": [],
- "shortageRisk": "UNAVAILABLE",
+ "supply": [
+  {
+   "label": "TODAY",
+   "value": "NORMAL → softening",
+   "note": "Fishing MARGINAL · activity REDUCED",
+   "tone": "ok"
+  },
+  {
+   "label": "24h",
+   "value": "NORMAL → softening",
+   "note": "Fishing MARGINAL · activity REDUCED",
+   "tone": "ok"
+  },
+  {
+   "label": "48h",
+   "value": "NORMAL → softening",
+   "note": "Fishing MARGINAL · activity REDUCED",
+   "tone": "ok"
+  },
+  {
+   "label": "3d",
+   "value": "NORMAL → softening",
+   "note": "Fishing MARGINAL · activity REDUCED",
+   "tone": "ok"
+  },
+  {
+   "label": "5d",
+   "value": "NORMAL → softening",
+   "note": "Fishing MARGINAL · activity REDUCED",
+   "tone": "ok"
+  },
+  {
+   "label": "7d",
+   "value": "ABOVE NORMAL",
+   "note": "Fishing GOOD · activity HIGH",
+   "tone": "good"
+  }
+ ],
+ "shortageRisk": "Shortage risk Tue–Sun. Elevated fishing/activity stress across multiple forecast days (guide only). No surge pattern detected",
  "bestWindow": {
-  "headline": "UNAVAILABLE",
-  "details": []
+  "headline": "Best hour ~ Tue 10:00 (next 24h) at Panlaitan PHT",
+  "details": [
+   "Calmest regional wind Tue 10 (~18 kph avg); windiest Wed 05 (~28 kph).",
+   "Lowest combined wind/current/rain score near Tue 10. Primary atm: ECMWF via Open-Meteo. Currents: Open-Meteo Marine currents."
+  ]
  },
  "turningPoint": {
   "date": "2026-12-21",
@@ -127,7 +171,7 @@
    ]
   }
  ],
- "currentsSourceLine": "UNAVAILABLE",
+ "currentsSourceLine": "Source: Open-Meteo Marine currents (not ECMWF). Snapshot 15 Dec 2026 · 6:17 AM PHT.",
  "areas": [
   {
    "id": "coron",
@@ -135,7 +179,7 @@
    "lat": 11.9988,
    "lng": 120.206,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.2,
     "dir": "NW",
@@ -154,10 +198,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 07:00 PHT"
+    ],
     "modelBestHour": "Tue 07"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "culion",
@@ -165,7 +210,7 @@
    "lat": 11.8905,
    "lng": 120.022,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.9,
     "dir": "WNW",
@@ -184,10 +229,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 20:00 PHT"
+    ],
     "modelBestHour": "Tue 20"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "linapacan",
@@ -195,7 +241,7 @@
    "lat": 11.491,
    "lng": 119.8682,
    "rating": "MARGINAL",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.8,
     "dir": "WNW",
@@ -214,10 +260,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 08:00 PHT"
+    ],
     "modelBestHour": "Tue 08"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "tara",
@@ -225,7 +272,7 @@
    "lat": 12.2729,
    "lng": 120.3641,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.4,
     "dir": "ESE",
@@ -244,10 +291,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 10:00 PHT"
+    ],
     "modelBestHour": "Tue 10"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "nangalao",
@@ -255,7 +303,7 @@
    "lat": 11.4362,
    "lng": 120.1636,
    "rating": "VERY POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.7,
     "dir": "W",
@@ -274,10 +322,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 11:00 PHT"
+    ],
     "modelBestHour": "Tue 11"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "cabunlawan",
@@ -285,7 +334,7 @@
    "lat": 11.3839,
    "lng": 120.0969,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.5,
     "dir": "W",
@@ -304,10 +353,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 11:00 PHT"
+    ],
     "modelBestHour": "Tue 11"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "decabaitot",
@@ -315,7 +365,7 @@
    "lat": 11.6483,
    "lng": 119.9629,
    "rating": "VERY POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 1.5,
     "dir": "WNW",
@@ -334,10 +384,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 11:00 PHT"
+    ],
     "modelBestHour": "Tue 11"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "alava",
@@ -345,7 +396,7 @@
    "lat": 11.7363,
    "lng": 119.9312,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 1.2,
     "dir": "WNW",
@@ -364,10 +415,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 13:00 PHT"
+    ],
     "modelBestHour": "Tue 13"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "galoc",
@@ -375,7 +427,7 @@
    "lat": 11.9273,
    "lng": 119.8768,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.3,
     "dir": "WNW",
@@ -394,10 +446,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 20:00 PHT"
+    ],
     "modelBestHour": "Tue 20"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "maglalambay",
@@ -405,7 +458,7 @@
    "lat": 11.9935,
    "lng": 119.8684,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.3,
     "dir": "WNW",
@@ -424,10 +477,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 10:00 PHT"
+    ],
     "modelBestHour": "Tue 10"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "ciron",
@@ -435,7 +489,7 @@
    "lat": 11.7804,
    "lng": 120.0837,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.3,
     "dir": "W",
@@ -454,10 +508,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 11:00 PHT"
+    ],
     "modelBestHour": "Tue 11"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "decabobo",
@@ -465,7 +520,7 @@
    "lat": 12.1295,
    "lng": 120.2089,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.0,
     "dir": "E",
@@ -484,10 +539,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 10:00 PHT"
+    ],
     "modelBestHour": "Tue 10"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "turda",
@@ -495,7 +551,7 @@
    "lat": 12.0959,
    "lng": 120.3073,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.2,
     "dir": "SSE",
@@ -514,10 +570,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 06:00 PHT"
+    ],
     "modelBestHour": "Tue 06"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "binudac",
@@ -525,7 +582,7 @@
    "lat": 11.819,
    "lng": 119.901,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.9,
     "dir": "WNW",
@@ -544,10 +601,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 14:00 PHT"
+    ],
     "modelBestHour": "Tue 14"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "panlaitan",
@@ -555,7 +613,7 @@
    "lat": 12.114,
    "lng": 119.858,
    "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 0.1,
     "dir": "W",
@@ -574,10 +632,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 10:00 PHT"
+    ],
     "modelBestHour": "Tue 10"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   },
   {
    "id": "barangonan",
@@ -585,7 +644,7 @@
    "lat": 11.3443,
    "lng": 119.6945,
    "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "ratingSource": "report",
    "current": {
     "kt": 1.4,
     "dir": "NW",
@@ -604,10 +663,11 @@
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
-    "report": null,
+    "report": [
+     "Best hour ~ Tue 13:00 PHT"
+    ],
     "modelBestHour": "Tue 13"
-   },
-   "note": "Not listed in this report; rating from live model rules"
+   }
   }
  ],
  "sources": {
