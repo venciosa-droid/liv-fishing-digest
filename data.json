@@ -1,7 +1,7 @@
 {
  "reportTime": "UNAVAILABLE",
  "confidence": "UNAVAILABLE",
- "liveSnapshot": "14 Dec 2026 · 6:17 AM PHT",
+ "liveSnapshot": "14 Dec 2026 · 2:13 PM PHT",
  "overall": "UNAVAILABLE",
  "limiter": "UNAVAILABLE",
  "limiterDetail": "UNAVAILABLE",
@@ -28,7 +28,7 @@
  "worstDay": {
   "date": "2026-12-19",
   "day": "Sat",
-  "windKt": "17",
+  "windKt": "16",
   "gustKt": "24",
   "rain": "Mostly dry"
  },
@@ -39,8 +39,8 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "10",
-   "gustKt": "15",
+   "windKt": "9.3",
+   "gustKt": "14",
    "rain": "Mostly dry",
    "flags": [
     "SHORTAGE"
@@ -52,8 +52,8 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "9.0",
-   "gustKt": "13",
+   "windKt": "8.0",
+   "gustKt": "12",
    "rain": "Mostly dry",
    "flags": [
     "BEST",
@@ -92,7 +92,7 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "13",
+   "windKt": "12",
    "gustKt": "15",
    "rain": "Mostly dry",
    "flags": [
@@ -105,7 +105,7 @@
    "fishing": "POOR",
    "activity": "LOW",
    "supply": "BELOW NORMAL",
-   "windKt": "17",
+   "windKt": "16",
    "gustKt": "24",
    "rain": "Mostly dry",
    "flags": [
@@ -138,136 +138,16 @@
    "rating": "GOOD",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.3,
-    "dir": "NE",
-    "range24h": "0.0–0.3",
+    "kt": 0.1,
+    "dir": "S",
+    "range24h": "0.0–0.5",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 2.4,
-    "dir": "E",
-    "gustKt": 4.5,
-    "source": "ECMWF via Open-Meteo"
-   },
-   "rain": {
-    "intensity": "None–Light",
-    "source": "ECMWF via Open-Meteo"
-   },
-   "bestWindow": {
-    "report": null,
-    "modelBestHour": "Mon 15"
-   },
-   "note": "Not listed in this report; rating from live model rules"
-  },
-  {
-   "id": "culion",
-   "name": "Culion",
-   "lat": 11.8905,
-   "lng": 120.022,
-   "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
-   "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.4–0.9",
-    "status": "Strong",
-    "source": "Open-Meteo Marine currents"
-   },
-   "wind": {
-    "kt": 2.4,
-    "dir": "E",
-    "gustKt": 4.5,
-    "source": "ECMWF via Open-Meteo"
-   },
-   "rain": {
-    "intensity": "None–Light",
-    "source": "ECMWF via Open-Meteo"
-   },
-   "bestWindow": {
-    "report": null,
-    "modelBestHour": "Mon 20"
-   },
-   "note": "Not listed in this report; rating from live model rules"
-  },
-  {
-   "id": "linapacan",
-   "name": "Linapacan",
-   "lat": 11.491,
-   "lng": 119.8682,
-   "rating": "MARGINAL",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
-   "current": {
-    "kt": 0.6,
-    "dir": "WNW",
-    "range24h": "0.2–0.8",
-    "status": "Moderate",
-    "source": "Open-Meteo Marine currents"
-   },
-   "wind": {
-    "kt": 6.5,
-    "dir": "NE",
-    "gustKt": 9.7,
-    "source": "ECMWF via Open-Meteo"
-   },
-   "rain": {
-    "intensity": "None–Light",
-    "source": "ECMWF via Open-Meteo"
-   },
-   "bestWindow": {
-    "report": null,
-    "modelBestHour": "Mon 21"
-   },
-   "note": "Not listed in this report; rating from live model rules"
-  },
-  {
-   "id": "tara",
-   "name": "Tara",
-   "lat": 12.2729,
-   "lng": 120.3641,
-   "rating": "GOOD",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
-   "current": {
-    "kt": 0.3,
-    "dir": "SE",
-    "range24h": "0.3–1.2",
-    "status": "Favorable",
-    "source": "Open-Meteo Marine currents"
-   },
-   "wind": {
-    "kt": 3.4,
+    "kt": 1.8,
     "dir": "ESE",
-    "gustKt": 5.1,
-    "source": "ECMWF via Open-Meteo"
-   },
-   "rain": {
-    "intensity": "None–Light",
-    "source": "ECMWF via Open-Meteo"
-   },
-   "bestWindow": {
-    "report": null,
-    "modelBestHour": "Mon 06"
-   },
-   "note": "Not listed in this report; rating from live model rules"
-  },
-  {
-   "id": "nangalao",
-   "name": "Nangalao",
-   "lat": 11.4362,
-   "lng": 120.1636,
-   "rating": "POOR",
-   "ratingSource": "live model rules (same as /api/live for all grounds)",
-   "current": {
-    "kt": 0.6,
-    "dir": "W",
-    "range24h": "0.3–0.7",
-    "status": "Moderate",
-    "source": "Open-Meteo Marine currents"
-   },
-   "wind": {
-    "kt": 19.0,
-    "dir": "ENE",
-    "gustKt": 24.5,
+    "gustKt": 9.9,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -281,6 +161,126 @@
    "note": "Not listed in this report; rating from live model rules"
   },
   {
+   "id": "culion",
+   "name": "Culion",
+   "lat": 11.8905,
+   "lng": 120.022,
+   "rating": "MARGINAL",
+   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "current": {
+    "kt": 0.8,
+    "dir": "W",
+    "range24h": "0.4–0.9",
+    "status": "Moderate",
+    "source": "Open-Meteo Marine currents"
+   },
+   "wind": {
+    "kt": 1.8,
+    "dir": "ESE",
+    "gustKt": 9.9,
+    "source": "ECMWF via Open-Meteo"
+   },
+   "rain": {
+    "intensity": "None–Light",
+    "source": "ECMWF via Open-Meteo"
+   },
+   "bestWindow": {
+    "report": null,
+    "modelBestHour": "Mon 22"
+   },
+   "note": "Not listed in this report; rating from live model rules"
+  },
+  {
+   "id": "linapacan",
+   "name": "Linapacan",
+   "lat": 11.491,
+   "lng": 119.8682,
+   "rating": "MARGINAL",
+   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "current": {
+    "kt": 0.6,
+    "dir": "W",
+    "range24h": "0.2–0.8",
+    "status": "Moderate",
+    "source": "Open-Meteo Marine currents"
+   },
+   "wind": {
+    "kt": 11.2,
+    "dir": "ENE",
+    "gustKt": 16.1,
+    "source": "ECMWF via Open-Meteo"
+   },
+   "rain": {
+    "intensity": "None–Light",
+    "source": "ECMWF via Open-Meteo"
+   },
+   "bestWindow": {
+    "report": null,
+    "modelBestHour": "Mon 22"
+   },
+   "note": "Not listed in this report; rating from live model rules"
+  },
+  {
+   "id": "tara",
+   "name": "Tara",
+   "lat": 12.2729,
+   "lng": 120.3641,
+   "rating": "POOR",
+   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "current": {
+    "kt": 1.0,
+    "dir": "SE",
+    "range24h": "0.5–1.2",
+    "status": "Strong",
+    "source": "Open-Meteo Marine currents"
+   },
+   "wind": {
+    "kt": 8.5,
+    "dir": "NW",
+    "gustKt": 11.7,
+    "source": "ECMWF via Open-Meteo"
+   },
+   "rain": {
+    "intensity": "None–Light",
+    "source": "ECMWF via Open-Meteo"
+   },
+   "bestWindow": {
+    "report": null,
+    "modelBestHour": "Tue 03"
+   },
+   "note": "Not listed in this report; rating from live model rules"
+  },
+  {
+   "id": "nangalao",
+   "name": "Nangalao",
+   "lat": 11.4362,
+   "lng": 120.1636,
+   "rating": "MARGINAL",
+   "ratingSource": "live model rules (same as /api/live for all grounds)",
+   "current": {
+    "kt": 0.4,
+    "dir": "WSW",
+    "range24h": "0.3–0.7",
+    "status": "Favorable",
+    "source": "Open-Meteo Marine currents"
+   },
+   "wind": {
+    "kt": 14.9,
+    "dir": "ENE",
+    "gustKt": 20.4,
+    "source": "ECMWF via Open-Meteo"
+   },
+   "rain": {
+    "intensity": "None–Light",
+    "source": "ECMWF via Open-Meteo"
+   },
+   "bestWindow": {
+    "report": null,
+    "modelBestHour": "Mon 20"
+   },
+   "note": "Not listed in this report; rating from live model rules"
+  },
+  {
    "id": "cabunlawan",
    "name": "Cabunlawan",
    "lat": 11.3839,
@@ -288,16 +288,16 @@
    "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.5,
-    "dir": "W",
+    "kt": 0.4,
+    "dir": "WSW",
     "range24h": "0.2–0.5",
-    "status": "Moderate",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 13.0,
+    "kt": 14.6,
     "dir": "ENE",
-    "gustKt": 16.3,
+    "gustKt": 20.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -318,16 +318,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 1.4,
+    "kt": 1.0,
     "dir": "NW",
     "range24h": "0.2–1.5",
     "status": "Strong",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 13.0,
+    "kt": 14.6,
     "dir": "ENE",
-    "gustKt": 16.3,
+    "gustKt": 20.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -348,16 +348,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 1.2,
+    "kt": 1.0,
     "dir": "WNW",
     "range24h": "0.3–1.2",
     "status": "Strong",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 4.1,
-    "dir": "NE",
-    "gustKt": 7.4,
+    "kt": 7.0,
+    "dir": "ENE",
+    "gustKt": 13.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -366,7 +366,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 23"
+    "modelBestHour": "Tue 13"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -378,16 +378,16 @@
    "rating": "GOOD",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.2,
-    "dir": "WNW",
-    "range24h": "0.1–0.7",
+    "kt": 0.4,
+    "dir": "S",
+    "range24h": "0.2–0.7",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 2.4,
-    "dir": "E",
-    "gustKt": 4.5,
+    "kt": 1.8,
+    "dir": "ESE",
+    "gustKt": 9.9,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -396,7 +396,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 06"
+    "modelBestHour": "Mon 14"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -405,19 +405,19 @@
    "name": "Maglalambay",
    "lat": 11.9935,
    "lng": 119.8684,
-   "rating": "GOOD",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.2,
-    "dir": "WNW",
-    "range24h": "0.1–0.7",
+    "kt": 0.4,
+    "dir": "S",
+    "range24h": "0.2–0.7",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 4.8,
-    "dir": "ENE",
-    "gustKt": 7.4,
+    "kt": 11.9,
+    "dir": "NW",
+    "gustKt": 16.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -426,7 +426,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 12"
+    "modelBestHour": "Tue 10"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -438,16 +438,16 @@
    "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.3,
+    "kt": 0.4,
     "dir": "WNW",
     "range24h": "0.2–0.5",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 12.8,
+    "kt": 12.2,
     "dir": "ENE",
-    "gustKt": 15.9,
+    "gustKt": 17.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -465,19 +465,19 @@
    "name": "Decabobo",
    "lat": 12.1295,
    "lng": 120.2089,
-   "rating": "GOOD",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.1,
-    "dir": "N",
+    "kt": 0.6,
+    "dir": "S",
     "range24h": "0.0–0.6",
-    "status": "Favorable",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 3.4,
-    "dir": "ESE",
-    "gustKt": 5.1,
+    "kt": 8.5,
+    "dir": "NW",
+    "gustKt": 11.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -486,7 +486,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 07"
+    "modelBestHour": "Tue 03"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -495,19 +495,19 @@
    "name": "Turda",
    "lat": 12.0959,
    "lng": 120.3073,
-   "rating": "GOOD",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.1,
-    "dir": "E",
-    "range24h": "0.1–1.1",
-    "status": "Favorable",
+    "kt": 0.8,
+    "dir": "SE",
+    "range24h": "0.2–1.1",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 3.4,
-    "dir": "ESE",
-    "gustKt": 5.1,
+    "kt": 8.5,
+    "dir": "NW",
+    "gustKt": 11.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -516,7 +516,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 06"
+    "modelBestHour": "Tue 03"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -525,19 +525,19 @@
    "name": "Binudac",
    "lat": 11.819,
    "lng": 119.901,
-   "rating": "POOR",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.9,
-    "dir": "WNW",
-    "range24h": "0.3–0.9",
-    "status": "Strong",
+    "kt": 0.6,
+    "dir": "W",
+    "range24h": "0.3–0.8",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 4.1,
-    "dir": "NE",
-    "gustKt": 7.4,
+    "kt": 7.0,
+    "dir": "ENE",
+    "gustKt": 13.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -546,7 +546,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Tue 01"
+    "modelBestHour": "Tue 13"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -555,19 +555,19 @@
    "name": "Panlaitan",
    "lat": 12.114,
    "lng": 119.858,
-   "rating": "GOOD",
+   "rating": "MARGINAL",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 0.1,
-    "dir": "W",
-    "range24h": "0.1–0.5",
+    "kt": 0.4,
+    "dir": "SSE",
+    "range24h": "0.2–0.5",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 4.8,
-    "dir": "ENE",
-    "gustKt": 7.4,
+    "kt": 11.9,
+    "dir": "NW",
+    "gustKt": 16.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -576,7 +576,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 12"
+    "modelBestHour": "Tue 10"
    },
    "note": "Not listed in this report; rating from live model rules"
   },
@@ -588,16 +588,16 @@
    "rating": "POOR",
    "ratingSource": "live model rules (same as /api/live for all grounds)",
    "current": {
-    "kt": 1.4,
-    "dir": "NW",
+    "kt": 0.9,
+    "dir": "WNW",
     "range24h": "0.2–1.4",
     "status": "Strong",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 13.4,
-    "dir": "NE",
-    "gustKt": 17.3,
+    "kt": 13.7,
+    "dir": "ENE",
+    "gustKt": 18.5,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -606,7 +606,7 @@
    },
    "bestWindow": {
     "report": null,
-    "modelBestHour": "Mon 22"
+    "modelBestHour": "Mon 20"
    },
    "note": "Not listed in this report; rating from live model rules"
   }
