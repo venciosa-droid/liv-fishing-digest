@@ -98,7 +98,7 @@ const windDeg=w=>{if(!w)return null;const d=num(w.deg);return d!=null?d:(DIR[w.d
 const curTone=k=>{const c=num(k);return c==null?'na':c<0.5?'fav':c<0.9?'mod':c<1.5?'str':'vs'};
 const currentLabel=c=>{const k=num(c?.kt);if(k==null)return 'Current UNAVAILABLE';return 'Current → '+(DIR[c.dir]!=null?c.dir+' ':'')+k.toFixed(1)+' kt'};
 // label placement [side,dx,dy]: keeps Decabobo/Turda and the Culion-Alava cluster apart; left labels clear the wind arrow
-const LABEL_POS={decabobo:['top',0,-14],galoc:['left',-66,0],binudac:['left',-66,-8],alava:['left',-66,14],nangalao:['right',10,-15],cabunlawan:['right',10,15]};
+const LABEL_POS={decabobo:['top',0,-14],galoc:['left',-66,0],binudac:['left',-66,-8],alava:['left',-66,14],nangalao:['right',10,-15],cabunlawan:['right',10,15],maricaban:['left',-12,-4],cabilauan:['right',120,-8]};
 const windLabel=w=>{const k=kph(w?.kt);if(k==null)return 'wind UNAVAILABLE';const g=kph(w.gustKt),dir=windDeg(w)==null?'':compass(windDeg(w))+' ';return dir+k+' kph'+(g==null?'':' g'+g)};
 const forecastLabel=t=>new Date(tPHT(t)).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZone:'Asia/Manila'})+' PHT';
 /* ---------- past hours (model's recent values, not observations) ---------- */
