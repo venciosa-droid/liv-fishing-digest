@@ -36,9 +36,9 @@ a{color:#8fd3ff}.top{background:#0b3d5c;padding:8px 12px;display:flex;flex-wrap:
 @media(min-width:900px){.wrap{grid-template-columns:1.6fr 1fr}#map{height:calc(100vh - 170px)}.side{height:calc(100vh - 140px);overflow:auto}}
 .forecast{padding:10px 12px;background:#132e40;border-bottom:1px solid #315267}.forecast-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}.forecast button{background:#11557e;color:white;border:1px solid #8fd3ff;border-radius:7px;padding:7px 14px;font:600 14px system-ui;cursor:pointer}.forecast button:disabled{opacity:.45;cursor:not-allowed}.forecast input{width:100%;accent-color:#7dd3fc;min-height:30px;cursor:pointer}.forecast-range{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:#bfe6ff}.forecast-note{font-size:12px;color:#bfe6ff;margin-top:4px}#forecast-time{font-size:15px}#forecast-state{margin-left:auto;font-size:12px;color:#bfe6ff}.forecast input:focus-visible,.forecast button:focus-visible{outline:3px solid #facc15;outline-offset:2px}
 .forecast.past{background:#2b2342;border-bottom-color:#7c5fb3}.forecast.past #forecast-time{color:#e9d5ff}.forecast .jump{padding:7px 10px}
-.track-wrap{position:relative;height:16px;margin:0 0 2px}.ftrack{position:absolute;left:8px;right:8px;top:2px;height:6px;border-radius:3px;background:#1e5b80;overflow:hidden}.ftrack .pastseg{position:absolute;left:0;top:0;bottom:0;background:repeating-linear-gradient(135deg,#8b6cc9 0 6px,#6d52a6 6px 12px)}
-.nowtick{position:absolute;top:-1px;width:2px;height:12px;background:#facc15;transform:translateX(-1px)}.nowtick span{position:absolute;top:10px;left:-12px;font-size:10px;color:#facc15;width:26px;text-align:center}
-.past-hint{display:none;margin-top:4px;padding:4px 8px;border-radius:6px;background:#3b2f5c;color:#f3e8ff;font-size:12px}.forecast.past .past-hint{display:block}
+.track-wrap{position:relative;height:24px;margin:0 0 2px;pointer-events:none}.ftrack{position:absolute;left:8px;right:8px;top:1px;height:12px;border-radius:3px;background:#1e5b80;overflow:hidden}.ftrack .pastseg{position:absolute;left:0;top:0;bottom:0;background:repeating-linear-gradient(135deg,#8b6cc9 0 6px,#6d52a6 6px 12px)}
+.nowtick{position:absolute;top:-2px;width:2px;height:17px;background:#facc15;transform:translateX(-1px);z-index:3}.nowtick span{position:absolute;top:17px;left:-12px;font-size:10px;color:#facc15;width:26px;text-align:center}
+.fband{position:absolute;top:0;bottom:0;background:rgba(134,239,172,.62);border-left:2px solid #dcfce7;border-right:2px solid #dcfce7;pointer-events:none}.fh-legend{display:inline-flex;align-items:center;gap:5px;margin-left:10px;padding:0 7px;border-radius:9px;background:#143d2a;color:#dcfce7;font-weight:600;white-space:nowrap}.fh-legend i{display:inline-block;width:18px;height:9px;border-radius:2px;background:rgba(134,239,172,.62);border-left:2px solid #dcfce7;border-right:2px solid #dcfce7}.fh-tag{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:9px;font-size:12px;font-weight:600;vertical-align:middle;white-space:nowrap}.fh-tag.in{background:#143d2a;color:#bbf7d0;border:1px solid #4ade80}.fh-tag.out{background:#1e293b;color:#cbd5e1;border:1px solid #64748b}@media(max-width:640px){.fh-legend{margin-left:0;margin-top:3px}.fh-tag{margin-left:6px}}.past-hint{display:none;margin-top:4px;padding:4px 8px;border-radius:6px;background:#3b2f5c;color:#f3e8ff;font-size:12px}.forecast.past .past-hint{display:block}
 .map-clock.past strong{color:#e9d5ff}.map-clock.past small{color:#c4b5fd}.map-clock.past{border-bottom-color:#8b6cc9}
 @media(min-width:900px){#map{height:calc(100vh - 330px);min-height:340px}.side{height:calc(100vh - 300px)}}
 .liv-station{background:none!important;border:none!important}.liv-station svg{display:block;filter:drop-shadow(0 0 2px #000) drop-shadow(0 1px 1px #000)}.lbl.station-lbl{color:#8fd3ff;font-weight:700;white-space:nowrap}.lg-station{display:inline-block;width:16px;height:16px;vertical-align:-2px;margin-right:2px}
@@ -48,9 +48,9 @@ a{color:#8fd3ff}.top{background:#0b3d5c;padding:8px 12px;display:flex;flex-wrap:
 <div class="status" id="status">Loading…</div>
 <div class="livebar" id="livebar">Loading…</div>
 <section class="forecast" aria-label="Hourly fishing forecast">
-<div class="forecast-head"><button id="forecast-m48" class="jump" type="button" title="Jump to 48 hours ago">−48h</button><button id="forecast-m24" class="jump" type="button" title="Jump to 24 hours ago">−24h</button><button id="forecast-now" type="button">Now</button><button id="forecast-play" type="button" disabled>▶ Play</button><strong id="forecast-time" aria-live="polite">Loading hourly forecast…</strong><span id="forecast-state"></span></div>
-<label for="forecast-slider" class="forecast-note">Drag to select an hour: past 48 hours (striped) to the end of the forecast · all times PHT</label><input id="forecast-slider" type="range" min="0" max="0" value="0" step="1" disabled aria-label="Forecast hour">
-<div class="track-wrap" aria-hidden="true"><div class="ftrack"><div class="pastseg" id="forecast-pastseg" style="width:0"></div></div><div class="nowtick" id="forecast-nowtick" style="left:8px;display:none"><span>Now</span></div></div>
+<div class="forecast-head"><button id="forecast-m48" class="jump" type="button" title="Jump to 48 hours ago">−48h</button><button id="forecast-m24" class="jump" type="button" title="Jump to 24 hours ago">−24h</button><button id="forecast-now" type="button">Now</button><button id="forecast-play" type="button" disabled>▶ Play</button><strong id="forecast-time" aria-live="polite">Loading hourly forecast…</strong><span id="forecast-fish-state"></span><span id="forecast-state"></span></div>
+<label for="forecast-slider" class="forecast-note">Drag to select an hour: past 48 hours (striped) to the end of the forecast · all times PHT <span class="fh-legend" id="fh-legend"><i aria-hidden="true"></i>Fishing hours 5 AM–6 PM</span></label><input id="forecast-slider" type="range" min="0" max="0" value="0" step="1" disabled aria-label="Forecast hour">
+<div class="track-wrap" aria-hidden="true"><div class="ftrack"><div class="pastseg" id="forecast-pastseg" style="width:0"></div><div id="forecast-fishbands"></div></div><div class="nowtick" id="forecast-nowtick" style="left:8px;display:none"><span>Now</span></div></div>
 <div class="forecast-range"><span id="forecast-start">—</span><span id="forecast-end">—</span></div><div class="past-hint" id="past-hint"></div><div class="forecast-note" id="forecast-note">Map colors, wind, gusts, rain and currents follow the selected hour. Supply panels remain from the report.</div>
 </section>
 <div class="wrap">
@@ -242,12 +242,35 @@ function computeStationLive(L,time=selectedTime){
 }
 function stopPlayback(){if(playTimer)clearInterval(playTimer);playTimer=null;$('forecast-play').textContent='▶ Play';$('forecast-play').setAttribute('aria-pressed','false')}
 function updateMapClock(){const active=forecastTimes.includes(selectedTime),past=active&&isPast(selectedTime);$('map-forecast-label').textContent=active?(past?'Past hour (model values, not observations)':'Forecast time'):'Report snapshot';$('map-forecast-time').textContent=active?(past?'Past · ':'')+forecastLabel(selectedTime):(D?RT():'Loading…');const mc=$('map-forecast-time').parentNode;if(mc&&mc.classList)mc.classList.toggle('past',past)}
+/* ---------- fishing hours 5 AM-6 PM PHT on the slider track ---------- */
+const FISH_START_H=5,FISH_END_H=18,PHT_OFF=8*36e5;
+const phtHour=t=>new Date(tPHT(t)+PHT_OFF).getUTCHours();
+const inFishingHours=t=>{const hr=phtHour(t);return hr>=FISH_START_H&&hr<=FISH_END_H};
+function sliderFrac(ms){ // fraction along the slider for a PHT instant, interpolated between hourly steps
+ const n=forecastTimes.length;if(n<2)return null;const ts=forecastTimes.map(tPHT);
+ if(ms<=ts[0])return 0;if(ms>=ts[n-1])return 1;
+ let lo=0,hi=n-1;while(hi-lo>1){const m=(lo+hi)>>1;if(ts[m]<=ms)lo=m;else hi=m}
+ const span=ts[hi]-ts[lo];return (lo+(span>0?(ms-ts[lo])/span:0))/(n-1)}
+function fishingBands(){ // [{left,width}] in % of the track, one per day, clipped to the slider range
+ const n=forecastTimes.length;if(n<2)return [];
+ const t0=tPHT(forecastTimes[0]),t1=tPHT(forecastTimes[n-1]),out=[];
+ const d0=new Date(t0+PHT_OFF);let day=Date.UTC(d0.getUTCFullYear(),d0.getUTCMonth(),d0.getUTCDate());
+ for(;day-PHT_OFF<=t1;day+=864e5){
+  const a=Math.max(day+FISH_START_H*36e5-PHT_OFF,t0),b=Math.min(day+FISH_END_H*36e5-PHT_OFF,t1);
+  if(b<=a)continue;const fa=sliderFrac(a),fb=sliderFrac(b);
+  if(fa==null||fb==null||fb<=fa)continue;out.push({left:fa*100,width:(fb-fa)*100})}
+ return out}
+function updateFishingBands(){const box=$('forecast-fishbands');if(!box)return;
+ box.innerHTML=fishingBands().map(b=>'<div class="fband" style="left:'+b.left.toFixed(3)+'%;width:'+b.width.toFixed(3)+'%"></div>').join('')}
+function fishingTag(t){return inFishingHours(t)?'<span class="fh-tag in">🎣 Fishing hours</span>':'<span class="fh-tag out">Outside fishing hours</span>'}
 function updateForecastControls(){
  updateMapClock();
  const active=forecastTimes.length>0,idx=Math.max(0,forecastTimes.indexOf(selectedTime));
  $('forecast-slider').disabled=!active;$('forecast-play').disabled=!active||forecastTimes.length<2;
  $('forecast-slider').max=String(Math.max(0,forecastTimes.length-1));$('forecast-slider').value=String(idx);
  $('forecast-time').textContent=active?timeLabel(selectedTime):'Hourly forecast UNAVAILABLE';
+ if($('forecast-fish-state'))$('forecast-fish-state').innerHTML=active?fishingTag(selectedTime):'';
+ updateFishingBands();
  const past=active&&isPast(selectedTime),sec=$('forecast-slider').parentNode;if(sec&&sec.classList)sec.classList.toggle('past',past);
  $('forecast-m48').disabled=$('forecast-m24').disabled=!active||!forecastTimes.some(t=>isPast(t));
  const n=forecastTimes.length,ni=active?hoursAgoIdx(forecastTimes,0):-1,frac=n>1&&ni>=0?ni/(n-1):0;
