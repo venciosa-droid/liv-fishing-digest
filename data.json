@@ -1,20 +1,20 @@
 {
- "reportTime": "1 Jan 2027 · 2:14 PM PHT",
+ "reportTime": "2 Jan 2027 · 6:21 AM PHT",
  "confidence": "HIGH",
- "liveSnapshot": "1 Jan 2027 · 2:14 PM PHT",
+ "liveSnapshot": "2 Jan 2027 · 6:21 AM PHT",
  "overall": "MARGINAL",
  "limiter": "WIND + CURRENT",
- "limiterDetail": "WIND + CURRENT (ECMWF 3–34 kph, gusts to 43; windiest: Nangalao, Barangonan, Cabunlawan, Decabaitot); currents 0.2–1.4 kt (Marine); stronger: Tara 1.3 kt SE (Strong), Nangalao 0.5 kt SW (Moderate), Decabobo 1.2 kt SE (Strong), Turda 1.4 kt SE (Strong), Binudac 0.5 kt SSW (Moderate), Maricaban 0.8 kt SSE (Moderate), Cabilauan Island 0.8 kt SSE (Moderate); rain light/dry",
+ "limiterDetail": "WIND + CURRENT (ECMWF 5–40 kph, gusts to 53; windiest: Nangalao, Cabunlawan, Decabaitot, Ciron); currents 0.1–1.2 kt (Marine); stronger: Tara 1.2 kt ESE (Strong), Nangalao 0.6 kt WSW (Moderate), Cabunlawan 0.5 kt WSW (Moderate), Decabobo 0.8 kt ESE (Moderate), Turda 1.0 kt SE (Strong); rain light/dry",
  "pagasa": {
   "status": "CLEAR",
   "detail": "PAGASA: CLEAR — No active gale/TCWS/heavy-rain alert matching Calamian / MIMAROPA / Luzon keywords in recent PAGASA Atom entries."
  },
  "changed": {
-  "title": "Change vs last digest (1 Jan AM)",
+  "title": "Change vs last digest (1 Jan PM)",
   "items": [
-   "Overall MARGINAL → MARGINAL. GOOD grounds 13 → 3 of 18. POOR grounds 1 → 5. VERY POOR grounds 0 → 0. Ground moves: Coron GOOD→MARGINAL; Culion GOOD→MARGINAL; Linapacan GOOD→MARGINAL; Nangalao MARGINAL→POOR; Cabunlawan GOOD→MARGINAL; Decabaitot GOOD→MARGINAL; Galoc GOOD→MARGINAL; Ciron GOOD→MARGINAL; Decabobo MARGINAL→POOR; Turda MARGINAL→POOR; Binudac GOOD→MARGINAL; Barangonan MARGINAL→POOR; Maricaban GOOD→MARGINAL; Cabilauan Island GOOD→MARGINAL. New grounds: none. Supply today through 48h: unchanged. Later supply: unchanged. Day ratings: unchanged.",
-   "Grounds: 3 GOOD / 10 MARGINAL / 5 POOR of 18. Above 18 kph is bad.",
-   "Fishermen activity: REDUCED today. Best window: Best hour ~ Fri 19 (next 24h) at Culion. Window quality: POOR. Calmest regional wind Fri 22 (~10 kph avg); windiest Sat 08 (~20 kph). Rest of today's fishing hours (2 PM–6 PM PHT): calmest regional wind Fri 18 (~14 kph avg); windiest Fri 14 (~18 kph avg). Saturday fishing hours in this 24h window (5 AM–1 PM PHT): calmest Sat 05 (~17 kph avg); windiest Sat 08 (~20 kph avg)."
+   "Overall MARGINAL → MARGINAL. GOOD grounds 3 → 7 of 18. POOR grounds 5 → 4. VERY POOR grounds 0 → 4. Ground moves: Coron MARGINAL→GOOD; Culion MARGINAL→GOOD; Linapacan MARGINAL→POOR; Nangalao POOR→VERY POOR; Cabunlawan MARGINAL→VERY POOR; Decabaitot MARGINAL→VERY POOR; Alava GOOD→MARGINAL; Galoc MARGINAL→GOOD; Ciron MARGINAL→VERY POOR; Decabobo POOR→MARGINAL; Maricaban MARGINAL→GOOD; Cabilauan Island MARGINAL→GOOD. New grounds: none. Supply today through 48h: unchanged. Later supply: unchanged. Day ratings: unchanged.",
+   "Grounds: 7 GOOD / 3 MARGINAL / 4 POOR / 4 VERY POOR of 18. Above 18 kph is bad.",
+   "Fishermen activity: REDUCED today. Best window: Best hour ~ Sat 22 (next 24h) at Coron, Culion, Galoc, Maricaban. Window quality: VERY POOR. Calmest regional wind Sat 22 (~8 kph avg); windiest Sat 09 (~24 kph). Today's fishing hours still ahead (6 AM–6 PM PHT): calmest regional wind Sat 18 (~14 kph avg); windiest Sat 09 (~24 kph avg)."
   ]
  },
  "supply": [
@@ -55,44 +55,31 @@
    "tone": "ok"
   }
  ],
- "shortageRisk": "Shortage risk Fri–Thu. Elevated fishing/activity stress across multiple forecast days (guide only). No surge pattern detected",
+ "shortageRisk": "Shortage risk Sat–Fri. Elevated fishing/activity stress across multiple forecast days (guide only). No surge pattern detected",
  "bestWindow": {
-  "headline": "Best hour ~ Fri 19:00 (next 24h) at Culion PHT",
+  "headline": "Best hour ~ Sat 22:00 (next 24h) at Coron, Culion, Galoc, Maricaban PHT",
   "details": [
-   "Window quality: POOR. Calmest regional wind Fri 22 (~10 kph avg); windiest Sat 08 (~20 kph). Rest of today's fishing hours (2 PM–6 PM PHT): calmest regional wind Fri 18 (~14 kph avg); windiest Fri 14 (~18 kph avg). Saturday fishing hours in this 24h window (5 AM–1 PM PHT): calmest Sat 05 (~17 kph avg); windiest Sat 08 (~20 kph avg).",
-   "Lowest combined wind/current/rain score near Fri 19. Primary atm: ECMWF via Open-Meteo. Currents: Open-Meteo Marine currents."
+   "Window quality: VERY POOR. Calmest regional wind Sat 22 (~8 kph avg); windiest Sat 09 (~24 kph). Today's fishing hours still ahead (6 AM–6 PM PHT): calmest regional wind Sat 18 (~14 kph avg); windiest Sat 09 (~24 kph avg).",
+   "Lowest combined wind/current/rain score near Sat 22. Primary atm: ECMWF via Open-Meteo. Currents: Open-Meteo Marine currents."
   ]
  },
  "turningPoint": null,
  "worstDay": {
-  "date": "2027-01-05",
-  "day": "Tue",
+  "date": "2027-01-06",
+  "day": "Wed",
   "windKt": "14",
-  "gustKt": "22",
+  "gustKt": "17",
   "rain": "Mostly dry"
  },
  "sevenDay": [
-  {
-   "date": "2027-01-01",
-   "day": "Fri",
-   "fishing": "MARGINAL",
-   "activity": "REDUCED",
-   "supply": "NORMAL → softening",
-   "windKt": "11",
-   "gustKt": "18",
-   "rain": "Mostly dry",
-   "flags": [
-    "SHORTAGE"
-   ]
-  },
   {
    "date": "2027-01-02",
    "day": "Sat",
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "10",
-   "gustKt": "16",
+   "windKt": "11",
+   "gustKt": "17",
    "rain": "Mostly dry",
    "flags": [
     "SHORTAGE"
@@ -104,8 +91,8 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "6.7",
-   "gustKt": "12",
+   "windKt": "7.6",
+   "gustKt": "11",
    "rain": "Mostly dry",
    "flags": [
     "SHORTAGE"
@@ -118,7 +105,7 @@
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
    "windKt": "13",
-   "gustKt": "19",
+   "gustKt": "18",
    "rain": "Mostly dry",
    "flags": [
     "TURNING",
@@ -131,11 +118,10 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "14",
-   "gustKt": "22",
+   "windKt": "12",
+   "gustKt": "21",
    "rain": "Mostly dry",
    "flags": [
-    "WORST",
     "SHORTAGE"
    ]
   },
@@ -145,10 +131,11 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "13",
+   "windKt": "14",
    "gustKt": "17",
    "rain": "Mostly dry",
    "flags": [
+    "WORST",
     "SHORTAGE"
    ]
   },
@@ -158,35 +145,48 @@
    "fishing": "MARGINAL",
    "activity": "REDUCED",
    "supply": "NORMAL → softening",
-   "windKt": "5.6",
-   "gustKt": "10",
-   "rain": "Light (1.8 mm)",
+   "windKt": "3.7",
+   "gustKt": "12",
+   "rain": "Mostly dry",
    "flags": [
     "BEST",
     "SHORTAGE"
    ]
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "fishing": "MARGINAL",
+   "activity": "REDUCED",
+   "supply": "NORMAL → softening",
+   "windKt": "7.1",
+   "gustKt": "13",
+   "rain": "Light (1.4 mm)",
+   "flags": [
+    "SHORTAGE"
+   ]
   }
  ],
- "currentsSourceLine": "Source: Open-Meteo Marine currents (not ECMWF). Snapshot 1 Jan 2027 · 2:14 PM PHT.",
+ "currentsSourceLine": "Source: Open-Meteo Marine currents (not ECMWF). Snapshot 2 Jan 2027 · 6:21 AM PHT.",
  "areas": [
   {
    "id": "coron",
    "name": "Coron",
    "lat": 11.9988,
    "lng": 120.206,
-   "rating": "MARGINAL",
+   "rating": "GOOD",
    "ratingSource": "report",
    "current": {
     "kt": 0.3,
     "dir": "SW",
-    "range24h": "0.1–0.6",
+    "range24h": "0.2–0.6",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 11.0,
-    "dir": "SE",
-    "gustKt": 17.7,
+    "kt": 6.2,
+    "dir": "E",
+    "gustKt": 8.6,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -195,9 +195,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 18:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Fri 18"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -205,19 +205,19 @@
    "name": "Culion",
    "lat": 11.8905,
    "lng": 120.022,
-   "rating": "MARGINAL",
+   "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.3,
-    "dir": "SSW",
-    "range24h": "0.0–0.4",
+    "kt": 0.1,
+    "dir": "S",
+    "range24h": "0.1–0.4",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 11.0,
-    "dir": "SE",
-    "gustKt": 17.7,
+    "kt": 6.2,
+    "dir": "E",
+    "gustKt": 8.6,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -226,9 +226,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 19:00 PHT"
+     "Best hour ~ Sat 19:00 PHT"
     ],
-    "modelBestHour": "Fri 19"
+    "modelBestHour": "Sat 19"
    }
   },
   {
@@ -236,30 +236,30 @@
    "name": "Linapacan",
    "lat": 11.491,
    "lng": 119.8682,
-   "rating": "MARGINAL",
+   "rating": "POOR",
    "ratingSource": "report",
    "current": {
     "kt": 0.4,
-    "dir": "S",
-    "range24h": "0.2–0.7",
+    "dir": "SSW",
+    "range24h": "0.3–0.7",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 14.2,
-    "dir": "E",
-    "gustKt": 20.2,
+    "kt": 15.8,
+    "dir": "ENE",
+    "gustKt": 20.8,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Sat 00:00 PHT"
+     "Best hour ~ Sat 21:00 PHT"
     ],
-    "modelBestHour": "Sat 00"
+    "modelBestHour": "Sat 21"
    }
   },
   {
@@ -270,16 +270,16 @@
    "rating": "POOR",
    "ratingSource": "report",
    "current": {
-    "kt": 1.3,
-    "dir": "SE",
-    "range24h": "1.1–1.5",
+    "kt": 1.2,
+    "dir": "ESE",
+    "range24h": "1.2–1.8",
     "status": "Strong",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 5.4,
-    "dir": "NNE",
-    "gustKt": 8.2,
+    "kt": 2.8,
+    "dir": "SE",
+    "gustKt": 9.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -288,9 +288,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 22:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Fri 22"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -298,30 +298,30 @@
    "name": "Nangalao",
    "lat": 11.4362,
    "lng": 120.1636,
-   "rating": "POOR",
+   "rating": "VERY POOR",
    "ratingSource": "report",
    "current": {
-    "kt": 0.5,
-    "dir": "SW",
-    "range24h": "0.5–0.7",
+    "kt": 0.6,
+    "dir": "WSW",
+    "range24h": "0.5–0.6",
     "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 18.2,
+    "kt": 21.7,
     "dir": "ENE",
-    "gustKt": 23.3,
+    "gustKt": 28.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Moderate",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 20:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 20"
    }
   },
   {
@@ -329,19 +329,19 @@
    "name": "Cabunlawan",
    "lat": 11.3839,
    "lng": 120.0969,
-   "rating": "MARGINAL",
+   "rating": "VERY POOR",
    "ratingSource": "report",
    "current": {
-    "kt": 0.4,
-    "dir": "SW",
-    "range24h": "0.4–0.6",
-    "status": "Favorable",
+    "kt": 0.5,
+    "dir": "WSW",
+    "range24h": "0.4–0.7",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 14.7,
+    "kt": 21.0,
     "dir": "ENE",
-    "gustKt": 19.0,
+    "gustKt": 28.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -350,9 +350,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 20:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 20"
    }
   },
   {
@@ -360,19 +360,19 @@
    "name": "Decabaitot",
    "lat": 11.6483,
    "lng": 119.9629,
-   "rating": "MARGINAL",
+   "rating": "VERY POOR",
    "ratingSource": "report",
    "current": {
-    "kt": 0.2,
-    "dir": "NE",
-    "range24h": "0.1–0.4",
+    "kt": 0.3,
+    "dir": "SSE",
+    "range24h": "0.2–0.5",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 14.7,
+    "kt": 21.0,
     "dir": "ENE",
-    "gustKt": 19.0,
+    "gustKt": 28.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -381,9 +381,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 20:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 20"
    }
   },
   {
@@ -391,19 +391,19 @@
    "name": "Alava",
    "lat": 11.7363,
    "lng": 119.9312,
-   "rating": "GOOD",
+   "rating": "MARGINAL",
    "ratingSource": "report",
    "current": {
-    "kt": 0.4,
+    "kt": 0.3,
     "dir": "SSW",
-    "range24h": "0.1–0.7",
+    "range24h": "0.2–0.8",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 1.7,
-    "dir": "SSW",
-    "gustKt": 8.0,
+    "kt": 12.5,
+    "dir": "ENE",
+    "gustKt": 15.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -412,9 +412,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -422,19 +422,19 @@
    "name": "Galoc",
    "lat": 11.9273,
    "lng": 119.8768,
-   "rating": "MARGINAL",
+   "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.4,
-    "dir": "S",
-    "range24h": "0.1–0.5",
+    "kt": 0.2,
+    "dir": "SSW",
+    "range24h": "0.2–0.6",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 11.0,
-    "dir": "SE",
-    "gustKt": 17.7,
+    "kt": 6.2,
+    "dir": "E",
+    "gustKt": 8.6,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -443,9 +443,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Sat 02:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Sat 02"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -456,27 +456,27 @@
    "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.3,
+    "kt": 0.1,
     "dir": "S",
     "range24h": "0.0–0.4",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 8.3,
-    "dir": "NNW",
-    "gustKt": 12.1,
+    "kt": 4.3,
+    "dir": "E",
+    "gustKt": 8.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Sat 03:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Sat 03"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -484,19 +484,19 @@
    "name": "Ciron",
    "lat": 11.7804,
    "lng": 120.0837,
-   "rating": "MARGINAL",
+   "rating": "VERY POOR",
    "ratingSource": "report",
    "current": {
     "kt": 0.2,
-    "dir": "WNW",
-    "range24h": "0.1–0.3",
+    "dir": "S",
+    "range24h": "0.0–0.3",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 13.2,
-    "dir": "E",
-    "gustKt": 18.7,
+    "kt": 20.8,
+    "dir": "ENE",
+    "gustKt": 27.2,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -505,9 +505,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 20:00 PHT"
+     "Best hour ~ Sat 17:00 PHT"
     ],
-    "modelBestHour": "Fri 20"
+    "modelBestHour": "Sat 17"
    }
   },
   {
@@ -515,19 +515,19 @@
    "name": "Decabobo",
    "lat": 12.1295,
    "lng": 120.2089,
-   "rating": "POOR",
+   "rating": "MARGINAL",
    "ratingSource": "report",
    "current": {
-    "kt": 1.2,
-    "dir": "SE",
-    "range24h": "0.8–1.2",
-    "status": "Strong",
+    "kt": 0.8,
+    "dir": "ESE",
+    "range24h": "0.8–1.5",
+    "status": "Moderate",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 5.4,
-    "dir": "NNE",
-    "gustKt": 8.2,
+    "kt": 2.8,
+    "dir": "SE",
+    "gustKt": 9.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -536,9 +536,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 22:00 PHT"
+     "Best hour ~ Sat 21:00 PHT"
     ],
-    "modelBestHour": "Fri 22"
+    "modelBestHour": "Sat 21"
    }
   },
   {
@@ -549,16 +549,16 @@
    "rating": "POOR",
    "ratingSource": "report",
    "current": {
-    "kt": 1.4,
+    "kt": 1.0,
     "dir": "SE",
-    "range24h": "1.0–1.4",
+    "range24h": "1.0–1.6",
     "status": "Strong",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 5.4,
-    "dir": "NNE",
-    "gustKt": 8.2,
+    "kt": 2.8,
+    "dir": "SE",
+    "gustKt": 9.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -567,9 +567,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 21:00 PHT"
+     "Best hour ~ Sat 21:00 PHT"
     ],
-    "modelBestHour": "Fri 21"
+    "modelBestHour": "Sat 21"
    }
   },
   {
@@ -580,16 +580,16 @@
    "rating": "MARGINAL",
    "ratingSource": "report",
    "current": {
-    "kt": 0.5,
-    "dir": "SSW",
-    "range24h": "0.3–0.7",
-    "status": "Moderate",
+    "kt": 0.3,
+    "dir": "SW",
+    "range24h": "0.3–0.8",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 1.7,
-    "dir": "SSW",
-    "gustKt": 8.0,
+    "kt": 12.5,
+    "dir": "ENE",
+    "gustKt": 15.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -598,9 +598,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -611,27 +611,27 @@
    "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.2,
-    "dir": "SSE",
+    "kt": 0.1,
+    "dir": "E",
     "range24h": "0.1–0.3",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 8.3,
-    "dir": "NNW",
-    "gustKt": 12.1,
+    "kt": 4.3,
+    "dir": "E",
+    "gustKt": 8.4,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Sat 04:00 PHT"
+     "Best hour ~ Sat 23:00 PHT"
     ],
-    "modelBestHour": "Sat 04"
+    "modelBestHour": "Sat 23"
    }
   },
   {
@@ -643,26 +643,26 @@
    "ratingSource": "report",
    "current": {
     "kt": 0.3,
-    "dir": "SE",
-    "range24h": "0.2–0.4",
+    "dir": "SW",
+    "range24h": "0.1–0.8",
     "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 15.6,
+    "kt": 19.1,
     "dir": "ENE",
-    "gustKt": 20.4,
+    "gustKt": 25.5,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
-    "intensity": "None–Light",
+    "intensity": "Light",
     "source": "ECMWF via Open-Meteo"
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 23:00 PHT"
+     "Best hour ~ Sat 17:00 PHT"
     ],
-    "modelBestHour": "Fri 23"
+    "modelBestHour": "Sat 17"
    }
   },
   {
@@ -670,19 +670,19 @@
    "name": "Maricaban",
    "lat": 12.172,
    "lng": 120.11,
-   "rating": "MARGINAL",
+   "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.8,
-    "dir": "SSE",
-    "range24h": "0.3–0.8",
-    "status": "Moderate",
+    "kt": 0.3,
+    "dir": "SE",
+    "range24h": "0.2–0.6",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 7.2,
-    "dir": "NE",
-    "gustKt": 13.0,
+    "kt": 2.5,
+    "dir": "ESE",
+    "gustKt": 4.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -691,9 +691,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Sat 05:00 PHT"
+     "Best hour ~ Sat 22:00 PHT"
     ],
-    "modelBestHour": "Sat 05"
+    "modelBestHour": "Sat 22"
    }
   },
   {
@@ -701,19 +701,19 @@
    "name": "Cabilauan Island",
    "lat": 12.166,
    "lng": 120.145,
-   "rating": "MARGINAL",
+   "rating": "GOOD",
    "ratingSource": "report",
    "current": {
-    "kt": 0.8,
-    "dir": "SSE",
-    "range24h": "0.5–0.9",
-    "status": "Moderate",
+    "kt": 0.4,
+    "dir": "ESE",
+    "range24h": "0.4–0.9",
+    "status": "Favorable",
     "source": "Open-Meteo Marine currents"
    },
    "wind": {
-    "kt": 5.4,
-    "dir": "NNE",
-    "gustKt": 8.2,
+    "kt": 2.8,
+    "dir": "SE",
+    "gustKt": 9.7,
     "source": "ECMWF via Open-Meteo"
    },
    "rain": {
@@ -722,9 +722,9 @@
    },
    "bestWindow": {
     "report": [
-     "Best hour ~ Fri 21:00 PHT"
+     "Best hour ~ Sat 21:00 PHT"
     ],
-    "modelBestHour": "Fri 21"
+    "modelBestHour": "Sat 21"
    }
   }
  ],
